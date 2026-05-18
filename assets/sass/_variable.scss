@@ -1,0 +1,27 @@
+$spicy: #cc331a;
+$classic: #6b141f;
+$veggie: #596b40;
+$premium: #c7a14d;
+$signature: #6b141f;
+
+$bgfooter: #1a140f;
+$bgheader: #1a140f;
+
+$txtinfo: #bfb8ad;
+$txtlegal: #73665c; /* C'est vraiment rien la même couleur, ça va fusionner hein.. */
+$txtpayment: #8c8075;
+$txtfooter: #998c80;
+
+$ctitle: #c7a14d;
+
+$pizzas: (
+  "margherita": url(/assets/img/margherita.webp),
+  "diavola": url(/assets/img/diavola.webp),
+  "cheese": url(/assets/img/cheese.webp),
+  "napoli": url(/assets/img/napoli.webp),
+  "prosciuto": url(/assets/img/prosciuto.webp),
+  "truffle": url(/assets/img/truffle.webp),
+  "calzone": url(/assets/img/calzone.webp),
+  "antonio": url(/assets/img/antonio.webp),
+  "ortolana": url(/assets/img/ortolana.webp),
+);

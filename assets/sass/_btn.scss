@@ -1,0 +1,124 @@
+.btn {
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.5s ease;
+
+  &__ghost {
+    color: #c7a14d;
+    background-color: #6b141f;
+    border: 1px solid #c7a14d;
+
+    &:hover {
+      background-color: #c7a14d;
+      color: #1a140f;
+      border: #6b141f;
+      transform: scale(1.2);
+    }
+  }
+
+  &__p {
+    color: #1a140f;
+    background-color: #c7a14d;
+    border: 1px solid;
+
+    &:hover {
+      background-color: #6b141f;
+      color: #c7a14d;
+      border: 1px solid #c7a14d;
+      transform: scale(1.2);
+    }
+  }
+
+  &__sidebar {
+    display: flex;
+    flex-direction: column;
+    padding: 24px 20px;
+    border-radius: 8px;
+    gap: 12px;
+    background-color: #6b141f;
+    &:hover {
+      background-color: #c7a14d;
+      color: #1a140f;
+      border: #6b141f;
+      transform: scale(1.2);
+    }
+
+    &__title {
+      color: #c7a14d;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    &__number {
+      color: #fff;
+      font-weight: 700;
+      font-size: 18px;
+    }
+    &__time {
+      color: #ccb2ad;
+      font-weight: 400;
+      font-size: 12px;
+    }
+  }
+
+  &__main {
+    &__tabs {
+      border: 1px solid #e0d9cc;
+      background-color: #fff;
+      padding: 8px 16px;
+      border-radius: 4px;
+      color: #4d453d;
+      &:focus,
+      &.active {
+        background-color: #6b141f;
+        color: #fff;
+        border: 0px;
+      }
+    }
+  }
+
+  &__card {
+    padding: 6px 14px;
+    background-color: #6b141f;
+    color: #fff;
+    font-size: 12px;
+    &:hover {
+      color: #c7a14d;
+      transform: scale(1.2);
+    }
+  }
+
+  &--banner {
+    padding: 14px 32px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+  }
+
+  &__footer {
+    border: #403833 1px solid;
+    border-radius: 4px;
+    background-color: #261f1a;
+    color: #b2a699;
+
+    padding: 6px 12px;
+
+    &:hover {
+      background-color: #6b141f;
+      color: #c7a14d;
+      border: 1px solid #c7a14d;
+      transform: scale(1.2);
+    }
+  }
+
+  &__submit {
+    @include text(14, 700, #1a140f);
+    border-radius: 0 4px 4px 0;
+    border: none;
+    padding: 12px 20px;
+    background-color: #c7a14d;
+    margin-left: -5px;
+  }
+}

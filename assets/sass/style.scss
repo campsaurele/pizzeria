@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter";
+}
+
+.hide {
+  display: none;
+}
+
+@import "./variable";
+@import "./mixin";
+@import "./header";
+@import "./btn";
+@import "./hero";
+@import "./content";
+@import "./card";
+@import "./banner";
+@import "./footer";

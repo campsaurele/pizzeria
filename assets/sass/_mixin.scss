@@ -1,0 +1,17 @@
+@mixin tag($color) {
+  background-color: $color;
+}
+
+@mixin flex-container($direction, $justify: none, $align: none) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: $justify;
+  align-items: $align;
+}
+
+@mixin text($size, $weight, $color, $spacing: none) {
+  font-size: #{$size}px;
+  font-weight: $weight;
+  color: $color;
+  letter-spacing: #{$spacing}px;
+}

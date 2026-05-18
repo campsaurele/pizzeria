@@ -1,0 +1,50 @@
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  height: 520px;
+  background-color: #1a140f;
+  background-position: left center;
+  background-image:
+    radial-gradient(
+      ellipse 50% 100% at 50% 50%,
+      #1a140f 33%,
+      rgba(26, 20, 15, 0.85) 50%,
+      transparent 80%
+    ),
+    url(/assets/img/pizzaHero.webp);
+  background-size: cover;
+
+  &__hr {
+    border: #c7a14d solid 2px;
+    width: 60px;
+  }
+
+  &__subtitle {
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: #c7a14d;
+  }
+
+  &__title {
+    font-weight: 700;
+    font-size: 60px;
+    color: #fff;
+    text-align: center;
+  }
+
+  &__desc {
+    font-weight: 300;
+    font-size: 16px;
+    color: #bfb2a8;
+  }
+
+  &__btn {
+    display: flex;
+    gap: 16px;
+    padding-top: 12px;
+  }
+}

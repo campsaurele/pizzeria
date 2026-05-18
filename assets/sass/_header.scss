@@ -1,0 +1,85 @@
+.header {
+  @include flex-container(column);
+  &__topbar {
+    @include flex-container(row, space-between, center);
+    height: 40px;
+    color: #bfb8ad;
+    font-size: 12px;
+    padding: 0 80px;
+
+    background-color: $bgheader;
+
+    &__side {
+      @include flex-container(row, space-between, center);
+      gap: 24px;
+    }
+
+    &__social {
+      display: flex;
+      gap: 12px;
+    }
+
+    &__link {
+      text-decoration: none;
+      color: #c7a14d;
+      font-size: 11px;
+      font-weight: bold;
+    }
+  }
+
+  &__nav {
+    display: flex;
+    flex-direction: row;
+    height: 72px;
+    align-items: center;
+    justify-content: space-between;
+    border: #997a33 solid 1px;
+    background-color: #6b141f;
+    padding: 0 80px;
+
+    &__list {
+      display: flex;
+      gap: 36px;
+    }
+
+    &__link {
+      text-decoration: none;
+      color: #f7f2e8;
+      font-size: 14px;
+      font-weight: medium;
+    }
+
+    &__actions {
+      display: flex;
+      gap: 12px;
+    }
+
+    &__logo {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 32px;
+
+      &__icon {
+        text-decoration: none;
+        background-color: #c7a14d;
+        border-radius: 20px;
+        padding: 0 11px;
+      }
+    }
+  }
+}
+
+.logo {
+  &__title {
+    font-weight: bold;
+    font-size: 20px;
+    color: #c7a14d;
+  }
+  &__subtitle {
+    font-weight: light;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #d9d1c7;
+  }
+}

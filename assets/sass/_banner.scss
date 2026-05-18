@@ -1,0 +1,25 @@
+.banner {
+  display: flex;
+  justify-content: space-between;
+  height: 200px;
+  background-color: #6b141f;
+  padding: 0 120px;
+  align-items: center;
+
+  &__text {
+    color: #e5ccc7;
+    font-size: 16px;
+    font-weight: 400;
+  }
+
+  &__title {
+    font-weight: 700;
+    font-size: 32px;
+    color: #fff;
+  }
+
+  &__btn {
+    display: flex;
+    gap: 16px;
+  }
+}
